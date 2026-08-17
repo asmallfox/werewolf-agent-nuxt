@@ -1,0 +1,27 @@
+{
+  "name": "werewolf-agent-nuxt",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.2.6",
+    "@langchain/langgraph": "^1.4.9",
+    "@langchain/openai": "^1.5.7",
+    "@pinia/nuxt": "^1.0.2",
+    "langchain": "^1.5.7",
+    "nuxt": "^4.5.2",
+    "pinia": "^4.0.3",
+    "vue": "^3.5.41",
+    "vue-router": "^5.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0"
+  }
+}
